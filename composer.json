@@ -10,12 +10,12 @@
     ],
     "require": {
         "php": ">=8.5 <8.7",
-        "kinetis/views": "dev-main",
+        "kinetis/views": "^1.2.1",
         "twig/twig": "^3.32.0"
     },
     "require-dev": {
         "infection/infection": "^0.35.16",
-        "kinetis/framework": "dev-main",
+        "kinetis/framework": "^1.38.1",
         "phpstan/phpstan": "^2.4.0",
         "phpunit/phpunit": "^13.5.4",
         "vimeo/psalm": "^7.45.1"
@@ -37,16 +37,6 @@
     "extra": {
         "kinetis": {}
     },
-    "repositories": [
-        {
-            "type": "path",
-            "url": "../framework"
-        },
-        {
-            "type": "path",
-            "url": "../views"
-        }
-    ],
     "config": {
         "sort-packages": true,
         "allow-plugins": {
